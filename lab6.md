@@ -1,4 +1,4 @@
-# Lab Assignment 3
+# Lab Assignment 6
 
 ## Created the Android Application by using Camera functionality and getting the current location using Google Maps.
 
